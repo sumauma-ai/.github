@@ -1,6 +1,6 @@
 ## Sumaúma AI Presence
 
-**Engenharia de presença em IAs Generativas.**
+**Engenharia de Presença em IAs Generativas.**
 São José dos Campos, SP, Brasil — [agenciasumauma.com](https://agenciasumauma.com)
 
 Medimos o que os sistemas de IA respondem sobre marcas e profissionais, e construímos os
